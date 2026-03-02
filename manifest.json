@@ -15,6 +15,7 @@
     "Dependencies": {
         "daniel.belmes:HytaleInteractions": "^1.1.1"
     },
+    "ServerVersion": "2026.02.19-1a311a592",
     "OptionalDependencies": {},
     "LoadBefore": {},
     "DisabledByDefault": false,
