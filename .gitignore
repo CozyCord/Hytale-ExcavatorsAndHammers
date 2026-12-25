@@ -27,3 +27,4 @@ gradle-app.setting
 env.file  
 .env  
 .env.*  # For environment-specific files (e.g., .env.dev)  
+.DS_store
